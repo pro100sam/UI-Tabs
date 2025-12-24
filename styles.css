@@ -1,0 +1,44 @@
+:root {
+  --c1: #d3d3d3;
+  --c2: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 100px auto;
+  padding: 10px;
+  background: var(--c1);
+  width: 425px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.tab {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 30px;
+  background-color: var(--c2);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.subtitle {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%);
+  top: 160px;
+  display: none;
+  background-color: var(--c1);
+  width: 425px;
+  padding: 10px;
+}
